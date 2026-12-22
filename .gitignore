@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.npy
+*.wav
+up.png
+EDSR_x4.pb
+inputs/
+out.mp4
+.DS_Store
